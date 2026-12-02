@@ -30,8 +30,8 @@
   "rows_downloaded": 440,
   "relations_written": 440,
   "rows_skipped_missing_nome_or_ente": 0,
-  "acquisition_date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T17:17:07+00:00",
+  "acquisition_date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T22:40:47+00:00",
   "parquet_written": true,
   "relation_type_emitted": "contract_renewed"
 }
